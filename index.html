@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EkoTabiat Ecosystem UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- BOSH QISM / PITCH DECK HEADER (6-rasm) -->
+    <header class="pitch-header">
+        <div class="pitch-badge"><i class="fa-solid fa-leaf"></i> EkoTabiat Pitch Deck</div>
+        <h1>Automating Recycling Through <span class="highlight">Gamification & Smart Logistics</span></h1>
+        <div class="pitch-features">
+            <div class="feat-chip"><i class="fa-solid fa-robot"></i> Automated Waste Collection</div>
+            <div class="feat-chip blue"><i class="fa-solid fa-award"></i> Gamified User Incentives</div>
+            <div class="feat-chip yellow"><i class="fa-solid fa-chart-line"></i> Real-time Impact Tracking</div>
+        </div>
+    </header>
+
+    <!-- MOBIL ILOVA CONTAINER (1, 2, 3, 4-rasmlar) -->
+    <main class="app-wrapper">
+        <div class="phone-container">
+
+            <!-- Top Header -->
+            <div class="phone-header">
+                <div class="user-profile">
+                    <div class="avatar-wrap">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100"
+                            class="avatar" alt="User">
+                        <span class="lvl-badge">Lv.3</span>
+                    </div>
+                    <div class="user-info">
+                        <h3>EkoTabiat</h3>
+                        <p>Eco Warrior</p>
+                    </div>
+                </div>
+                <button class="notif-btn"><i class="fa-regular fa-bell"></i></button>
+            </div>
+
+            <!-- 1-RASM: HOME SCREEN -->
+            <section id="screen-home" class="app-screen active">
+                <div class="challenge-card">
+                    <div class="challenge-header">
+                        <div>
+                            <div class="challenge-title">Daily Challenge</div>
+                            <div class="challenge-sub">Complete 3 scans to unlock Silver Tier</div>
+                        </div>
+                        <div class="points-badge">
+                            <span class="pts">250</span><span class="max-pts"> / 500 pts</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 50%;"></div>
+                    </div>
+                    <div class="progress-text">250 points to next reward</div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card plastic">
+                        <div class="stat-icon"><i class="fa-solid fa-recycle"></i></div>
+                        <div class="stat-value">12.5 kg</div>
+                        <div class="stat-label">PLASTIC SAVED</div>
+                    </div>
+                    <div class="stat-card co2">
+                        <div class="stat-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <div class="stat-value">4.2 kg</div>
+                        <div class="stat-label">CO2 REDUCTION</div>
+                    </div>
+                </div>
+
+                <div class="section-label">QUICK ACTIONS</div>
+                <div class="action-cards">
+                    <div class="action-card blue" onclick="switchTab('map')">
+                        <div class="action-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div class="action-text">
+                            <h4>Find Drop-off</h4>
+                            <p>Locate nearby recycling bins</p>
+                        </div>
+                    </div>
+                    <div class="action-card green" onclick="switchTab('scanner')">
+                        <div class="action-icon"><i class="fa-solid fa-qrcode"></i></div>
+                        <div class="action-text">
+                            <h4>Scan Item</h4>
+                            <p>Identify recycling rules</p>
+                        </div>
+                    </div>
+                    <div class="action-card yellow" onclick="switchTab('rewards')">
+                        <div class="action-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="action-text">
+                            <h4>Rewards Catalog</h4>
+                            <p>Redeem your eco-points</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2-RASM: MAP SCREEN -->
+            <section id="screen-map" class="app-screen">
+                <div class="map-view">
+                    <div class="map-top-bar">
+                        <div class="map-search">
+                            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                            <input type="text" placeholder="Search for bins, locations...">
+                        </div>
+                        <div class="filter-chips">
+                            <div class="chip"><span class="dot blue"></span> Plastic</div>
+                            <div class="chip"><span class="dot green"></span> Paper</div>
+                            <div class="chip"><span class="dot yellow"></span> Glass</div>
+                        </div>
+                    </div>
+
+                    <div class="pin-marker">
+                        <i class="fa-solid fa-recycle"></i>
+                    </div>
+
+                    <div class="map-card">
+                        <div class="card-tags">
+                            <span class="tag green">SMART BIN</span>
+                            <span class="tag yellow"><i class="fa-solid fa-bolt"></i> 2X POINTS TODAY</span>
+                        </div>
+                        <h3>Station #42</h3>
+                        <div class="sub"><i class="fa-solid fa-location-dot"></i> 1.2 km away • Central Park</div>
+
+                        <div class="capacity-box">
+                            <div class="capacity-info">
+                                <span>Current Capacity</span>
+                                <span class="capacity-val">75%</span>
+                            </div>
+                            <div class="progress-bar-bg map-progress">
+                                <div class="progress-bar-fill map-fill" style="width: 75%;"></div>
+                            </div>
+                            <span class="fill-estimate">Fills up in approx. 4 hours</span>
+                        </div>
+
+                        <div class="materials-row">
+                            <p>Accepted Materials</p>
+                            <div class="mat-icons">
+                                <span class="mat-icon"><i class="fa-solid fa-recycle"></i></span>
+                                <span class="mat-icon"><i class="fa-solid fa-file-lines"></i></span>
+                            </div>
+                        </div>
+
+                        <button class="nav-btn"><i class="fa-solid fa-location-arrow"></i> Navigate Here</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4-RASM: SCANNER SCREEN (AR MODE) -->
+            <section id="screen-scanner" class="app-screen">
+                <div class="scanner-view">
+                    <div class="ar-overlay">
+                        <div class="ar-header">
+                            <button class="icon-btn"><i class="fa-solid fa-bolt-slash"></i></button>
+                            <div class="mode-pill">AR MODE</div>
+                            <button class="icon-btn"><i class="fa-regular fa-circle-question"></i></button>
+                        </div>
+
+                        <!-- AR Viewport Scanner Box -->
+                        <div class="scan-frame">
+                            <div class="corner top-left"></div>
+                            <div class="corner top-right"></div>
+                            <div class="corner bottom-left"></div>
+                            <div class="corner bottom-right"></div>
+
+                            <!-- Item Info Floating Card -->
+                            <div class="ar-card">
+                                <i class="fa-solid fa-droplet ar-card-icon"></i>
+                                <div class="ar-card-body">
+                                    <h4>PET Plastic Bottle</h4>
+                                    <p>Recyclable Material</p>
+                                    <span class="pts-tag">+15 Points</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ar-footer">
+                            <div class="tip-box">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <p>Tip: Empty liquids and crush before depositing to save space.</p>
+                            </div>
+                            <div class="scan-actions">
+                                <button class="btn-secondary"><i class="fa-solid fa-pen-to-square"></i> Manual</button>
+                                <button class="btn-primary"><i class="fa-solid fa-circle-check"></i> Deposit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3-RASM: REWARDS SCREEN -->
+            <section id="screen-rewards" class="app-screen">
+                <div class="pts-overview">
+                    <p class="pts-subtitle">Available Eco Points</p>
+                    <div class="amount">12,450 <span class="ep-unit">EP</span></div>
+                    <p class="pts-rank">You are in the top 5% of recyclers this month!</p>
+                    <button class="claim-btn"><i class="fa-solid fa-gift"></i> Claim Daily Bonus</button>
+                </div>
+
+                <div class="section-label-flex">
+                    <span>MARKETPLACE</span>
+                    <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="market-item">
+                    <div class="item-img transport"><i class="fa-solid fa-bus"></i></div>
+                    <div class="item-details">
+                        <div>
+                            <h4 class="item-title">Free Bus Pass</h4>
+                            <p class="item-desc">Valid for 10 rides on all city routes.</p>
+                            <p class="item-cost">2,500 EP</p>
+                        </div>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+                </div>
+
+                <div class="market-item">
+                    <div class="item-img food"><i class="fa-solid fa-mug-hot"></i></div>
+                    <div class="item-details">
+                        <div>
+                            <h4 class="item-title">Coffee Discount</h4>
+                            <p class="item-desc">50% off your next eco-friendly brew.</p>
+                            <p class="item-cost">500 EP</p>
+                        </div>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+                </div>
+
+                <!-- Leaderboard (3-rasm pastki qismi) -->
+                <div class="section-label margin-top">COMMUNITY LEADERBOARD</div>
+                <div class="leaderboard-card">
+                    <div class="lb-item">
+                        <span class="rank">1</span>
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=60"
+                            alt="">
+                        <div class="lb-info">
+                            <h4>Sarah J.</h4>
+                            <p>Eco Warrior</p>
+                        </div>
+                        <span class="lb-pts">4,250</span>
+                    </div>
+                    <div class="lb-item active-user">
+                        <span class="rank">12</span>
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=60"
+                            alt="">
+                        <div class="lb-info">
+                            <h4>You</h4>
+                            <p class="green-text">Moving up!</p>
+                        </div>
+                        <span class="lb-pts">2,100</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Navigation Bottom Bar -->
+            <nav class="bottom-nav">
+                <div class="nav-item active" onclick="switchTab('home')">
+                    <div class="nav-icon-wrap"><i class="fa-solid fa-house"></i></div>
+                    <span>Home</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('map')">
+                    <div class="nav-icon-wrap"><i class="fa-solid fa-map-pin"></i></div>
+                    <span>Map</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('scanner')">
+                    <div class="nav-icon-wrap"><i class="fa-solid fa-qrcode"></i></div>
+                    <span>Scanner</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('rewards')">
+                    <div class="nav-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                    <span>Rewards</span>
+                </div>
+            </nav>
+        </div>
+    </main>
+
+    <!-- 5-RASM: SYSTEM FLOWCHART DIAGRAM SECTION -->
+    <section class="system-flow-section">
+        <h2>Automated Waste Management System</h2>
+        <div class="flow-container">
+            <div class="flow-step">
+                <div class="step-num">1</div>
+                <h4>USER REGISTRATION</h4>
+                <div class="step-icon"><i class="fa-solid fa-user-check"></i></div>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="step-num">2</div>
+                <h4>WASTE SORTING</h4>
+                <div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="step-num">3</div>
+                <h4>MAP NAVIGATION</h4>
+                <div class="step-icon"><i class="fa-solid fa-route"></i></div>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="step-num">4</div>
+                <h4>WASTE DEPOSIT</h4>
+                <div class="step-icon"><i class="fa-solid fa-dumpster"></i></div>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step highlight">
+                <div class="step-num">5</div>
+                <h4>INSTANT BONUS</h4>
+                <div class="step-icon"><i class="fa-solid fa-wallet"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function switchTab(screenName) {
+            document.querySelectorAll('.app-screen').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+
+            document.getElementById('screen-' + screenName).classList.add('active');
+
+            const navs = document.querySelectorAll('.nav-item');
+            if (screenName === 'home') navs[0].classList.add('active');
+            if (screenName === 'map') navs[1].classList.add('active');
+            if (screenName === 'scanner') navs[2].classList.add('active');
+            if (screenName === 'rewards') navs[3].classList.add('active');
+        }
+    </script>
+</body>
+
+</html>
